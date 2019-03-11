@@ -80,10 +80,9 @@ The login page displays a login form with two mandatory fields: username and pas
 
 In order to access to the rest of the pages, the correct credentials have to set. Once the correct data is introduced and the submit button is clicked, the app redirects the user to a home page.
 
-image::images/loginpage.PNG["Ionic login page en", link="images/loginpage.PNG"]
-image::images/loginpage_es.PNG["Ionic login page es", link="images/loginpage_es.PNG"]
+image:images/loginpage.PNG["Ionic login page en", 241, link="images/loginpage.PNG"] image:images/loginpage_es.PNG["Ionic login page es", 241, link="images/loginpage_es.PNG"]
 
-image::images/menu.PNG["Ionic menu", link="images/menu.PNG"]
+image::images/menu.PNG["Ionic menu", 65%, link="images/menu.PNG"]
 
 NOTE: For testing purposes, user and password are equals: waiter
 
@@ -94,7 +93,7 @@ Home is the first page a valid user see, it contains the Capgemini logo and a he
 
 Images and "custom" icons must be included in the corresponding folders in the *assets\images* or *assets\icons* folders found in src.
 
-image::images/homepage.PNG["Ionic home page", link="images/homepage.PNG"]
+image::images/homepage.PNG["Ionic home page", 65%,link="images/homepage.PNG"]
 
 :numbered:
 === Sample data list
@@ -103,13 +102,11 @@ The purpose of the Sample data list page is to show the data that receives from 
 
 This page uses the same header as the home page, furthermore, it has another menu which allows the user to modify, add, delete and search data, however modify and delete options are only avaible when an element from the displayed list is clicked.
 
-image::images/sample-data-no-click.PNG["Ionic sample data list", link="images/sample-data-no-click.PNG"]
-
-image::images/sample-data-click.PNG["Ionic sample data list clicked", link="images/sample-data-click.PNG"]
+image:images/sample-data-no-click.PNG["Ionic sample data list", 241, link="images/sample-data-no-click.PNG"] image:images/sample-data-click.PNG["Ionic sample data list clicked", 241, link="images/sample-data-click.PNG"]
 
 :numbered:
 === Sample data detail
 
 Sample data detail show the details of a selected item in the Sample data list page.
 
-image::images/data-detail.PNG["Ionic data detail", link="images/data-detail.PNG"]
+image::images/data-detail.PNG["Ionic data detail", 65%, link="images/data-detail.PNG"]
