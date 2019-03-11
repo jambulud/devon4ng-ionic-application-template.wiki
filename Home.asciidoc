@@ -63,7 +63,7 @@ by setting the jwt token stored in auth-Service in the headers of the messages o
 
 Finally, a service is needed to retrieve and modifiy data. This functionality can be found on *sampledata-rest.ts*.
 
-image::images/ionic-flow.PNG["Ionic flow", 241, link="images/ionic-flow.PNG"] 
+image::images/ionic-flow.png["Ionic flow", 241, link="images/ionic-flow.png"] 
 
 :numbered:
 === Application component
