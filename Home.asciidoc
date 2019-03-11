@@ -82,7 +82,7 @@ In order to access to the rest of the pages, the correct credentials have to set
 
 image:images/loginpage.PNG["Ionic login page en", 241, link="images/loginpage.PNG"] image:images/loginpage_es.PNG["Ionic login page es", 241, link="images/loginpage_es.PNG"]
 
-image::images/menu.PNG["Ionic menu", 65%, link="images/menu.PNG"]
+image::images/menu.PNG["Ionic menu", 241, link="images/menu.PNG"]
 
 NOTE: For testing purposes, user and password are equals: waiter
 
@@ -93,7 +93,7 @@ Home is the first page a valid user see, it contains the Capgemini logo and a he
 
 Images and "custom" icons must be included in the corresponding folders in the *assets\images* or *assets\icons* folders found in src.
 
-image::images/homepage.PNG["Ionic home page", 65%,link="images/homepage.PNG"]
+image::images/homepage.PNG["Ionic home page", 241,link="images/homepage.PNG"]
 
 :numbered:
 === Sample data list
@@ -109,4 +109,4 @@ image:images/sample-data-no-click.PNG["Ionic sample data list", 241, link="image
 
 Sample data detail show the details of a selected item in the Sample data list page.
 
-image::images/data-detail.PNG["Ionic data detail", 65%, link="images/data-detail.PNG"]
+image::images/data-detail.PNG["Ionic data detail", 241, link="images/data-detail.PNG"]
