@@ -38,13 +38,14 @@ The last command opens Android Studio. Once it is opened, build the sdk and run 
 :numbered:
 == App
 
-In the app.html we can generate the contents of the menu we're going to use in all the aplication, which includes the 
-diferent pages which we allow access from the menu, as well as manage the navigation when clicking those pages.
+In the *app.component.html* we can generate the contents of the menu we're going to use in all the aplication, which includes the diferent pages which we allow access from the menu, as well as manage the navigation when clicking those pages.
 
-app.component.ts contains the array with the pages and its components, this is the place to add new pages that show on the menu.
+*app.component.ts* contains the array with the pages and its components, this is the place to add new pages that show on the menu.
 
-app.module.ts is the big deal, we need to declare every component used in the application as well as the
+*app.module.ts* is the big deal, we need to declare every component used in the application as well as the
 diferent providers (called services in angular).
+
+Since its version 4, the way ionic manages the navigation is identical as angular, moreover, ionic generates the same *app-routing.module.ts* to manage angular's routing.
 
 :numbered:
 === Aplication services
@@ -61,6 +62,8 @@ by setting the jwt token stored in auth-Service in the headers of the messages o
 *loginProvider* is a service that builds the http petition and returns it as a promise.
 
 Finally, a service is needed to retrieve and modifiy data. This functionality can be found on *sampledata-rest.ts*.
+
+image::images/ionic-flow.PNG["Ionic flow", 241, link="images/ionic-flow.PNG"] 
 
 :numbered:
 === Application component
