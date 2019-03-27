@@ -53,16 +53,16 @@ Since its version 4, the way ionic manages the navigation is identical as angula
 
 First we have the exported URL of the backend service in the environments folder, *environment.ts*. This file only has the address we're connecting with the application.
 
-Secondly we have *business-operator.ts*, a service whose purpose is building the different paths needed in the application. It relies on the URL of environment.ts.
+Secondly we have *business-operator.service.ts*, a service whose purpose is building the different paths needed in the application. It relies on the URL of environment.ts.
 
 In *auth-service* we manage the state of authentication of the user, and the storage of the jwt token, necessary for authenthication after the login. Related with this server, insided the file *auth-guard.service.ts* there is an authentication guard, which restricts the access to not allowed pages.
 
-There is an interceptor implemented in *httpinterceptor.ts*, his only role in the template application is to modify the messages we send 
+There is an interceptor implemented in *http-interceptor.service.ts*, his only role in the template application is to modify the messages we send 
 by setting the jwt token stored in auth-Service in the headers of the messages out.
 
 *loginProvider* is a service that builds the http petition and returns it as a promise.
 
-Finally, a service is needed to retrieve and modifiy data. This functionality can be found on *sampledata-rest.ts*.
+Finally, a service is needed to retrieve and modifiy data. This functionality can be found on *sampledata-rest.service.ts*.
 
 image::images/ionic-flow.png["Ionic flow", link="images/ionic-flow.png"] 
 
