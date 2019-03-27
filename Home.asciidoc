@@ -27,9 +27,10 @@ To run the front-end, the following steps have to be done:
 
 After that, a browser window will be opened to show the app.
 
-* To display the results on an android device:
+To display the results on an android device:
 
 * run `ionic build --configuration=android`
+* run `npx cap add android`
 * run `npx cap copy`
 * run `npx cap open android`
 
