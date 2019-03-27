@@ -60,7 +60,7 @@ In *auth.service.ts* we manage the state of authentication of the user, and the 
 There is an interceptor implemented in *http-interceptor.service.ts*, his only role in the template application is to modify the messages we send 
 by setting the jwt token stored in auth-Service in the headers of the messages out.
 
-*loginProvider* is a service that builds the http petition and returns it as a promise.
+*login.service.ts* is a service that builds the http petition and returns it as a promise.
 
 Finally, a service is needed to retrieve and modifiy data. This functionality can be found on *sampledata-rest.service.ts*.
 
